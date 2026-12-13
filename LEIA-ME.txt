@@ -1,0 +1,5 @@
+META 31K — PWA para Android
+Hospede os arquivos em um servidor HTTPS (por exemplo Firebase Hosting). Abra o endereço no Chrome Android e use menu > Instalar aplicativo ou Adicionar à tela inicial. Não é APK.
+Modo local: config.js vazio. Dados persistem ao sair e entrar no mesmo navegador, mas podem ser apagados ao limpar dados. A senha é apenas uma barreira local de demonstração, não autenticação segura.
+Modo online: crie projeto Firebase, registre aplicativo Web, copie o objeto de configuração para config.js, habilite Authentication > Email/password, crie Firestore e publique firestore.rules. Configure o domínio autorizado em Authentication. Publique os arquivos em HTTPS. Cada UID terá seu próprio registro. Não há verificação de e-mail nem recuperação de senha nesta versão. Não registre dados bancários.
+O app registra depósitos manualmente; não transfere dinheiro. A versão online precisa de conexão para salvar. Não use simultaneamente em múltiplos aparelhos, pois a última gravação pode substituir alterações anteriores.
